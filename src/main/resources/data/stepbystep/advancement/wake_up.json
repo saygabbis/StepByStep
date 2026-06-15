@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:apple"
+    },
+    "title": {
+      "translate": "advancements.wake_up.title"
+    },
+    "description": {
+      "translate": "advancements.wake_up.descr"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "first_steps": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "dimension": "minecraft:overworld"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10,
+    "function": "stepbystep:wake_up/on_grant"
+  },
+  "sends_telemetry_event": true
+}

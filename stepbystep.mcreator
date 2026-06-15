@@ -1,0 +1,57 @@
+{
+  "mod_elements": [
+    {
+      "name": "WakeUp",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "wake_up",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/stepbystep/advancement/wake_up.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "advancements.wake_up.descr": "Awaken to a new day, a new life.",
+      "advancements.wake_up.title": "Wake Up"
+    },
+    "pt_br": {
+      "advancements.wake_up.descr": "Entre no Mundo Superior pela primeira vez.",
+      "advancements.wake_up.title": "Despertar"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/mc/saygabbis/stepbystep/StepbystepMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "stepbystep",
+    "modName": "StepByStep",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "mc.saygabbis.stepbystep"
+  },
+  "mcreatorVersion": 202600114619
+}

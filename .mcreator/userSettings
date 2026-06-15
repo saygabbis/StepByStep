@@ -1,0 +1,35 @@
+{
+  "workspacePanelIconSize": "TILES",
+  "workspacePanelSortType": "CREATED",
+  "workspacePanelSortAscending": true,
+  "projectBrowserState": {
+    "expandedPaths": [
+      "[, StepByStep]",
+      "[, StepByStep, Source (Gradle)]",
+      "[, StepByStep, Source (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\java\\mc]",
+      "[, StepByStep, Source (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\java\\mc, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\java\\mc\\saygabbis]",
+      "[, StepByStep, Source (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\java\\mc, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\java\\mc\\saygabbis, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\java\\mc\\saygabbis\\stepbystep]",
+      "[, StepByStep, Resources (Gradle)]",
+      "[, StepByStep, Resources (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\assets]",
+      "[, StepByStep, Resources (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\assets, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\assets\\stepbystep]",
+      "[, StepByStep, Resources (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\assets, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\assets\\stepbystep, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\assets\\stepbystep\\lang]",
+      "[, StepByStep, Resources (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data]",
+      "[, StepByStep, Resources (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data\\stepbystep]",
+      "[, StepByStep, Resources (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data\\stepbystep, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data\\stepbystep\\advancement]",
+      "[, StepByStep, Resources (Gradle), C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data\\stepbystep, C:\\Users\\jonas\\OneDrive\\Documentos\\GABBIS\\MCREATOR\\src\\main\\resources\\data\\stepbystep\\function]"
+    ]
+  },
+  "leftDockState": {
+    "expandedDock": "project_browser",
+    "dockSizes": {
+      "project_browser": 280
+    }
+  },
+  "bottomDockState": {
+    "dockSizes": {
+      "console": 300,
+      "code_viewer": 300,
+      "debugger": 300
+    }
+  }
+}
